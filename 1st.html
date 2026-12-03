@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Compliment 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-family: 'Fredoka', sans-serif;
+    background:
+        radial-gradient(circle at 15% 10%, #ffd5e8, transparent 45%),
+        radial-gradient(circle at 85% 65%, #e7baff, transparent 45%),
+        radial-gradient(circle at 45% 100%, #ffe2b9, transparent 45%),
+        #fff0f7;
+}
+
+.card {
+    position: relative;
+    width: 368px;
+    min-height: 448px;
+    padding: 33px 22px 25px;
+    background: rgba(255,255,255,0.96);
+    border: 4px solid #ffb1d0;
+    outline: 5px solid white;
+    border-radius: 34px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0 15px 40px rgba(255, 117, 171, 0.12);
+    animation: appear 0.8s ease;
+}
+
+.top-dots {
+    position: absolute;
+    top: -14px;
+    display: flex;
+    gap: 9px;
+}
+
+.top-dots span {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #ffb4d0;
+}
+
+.top-dots span:nth-child(2) {
+    background: #ff5b9b;
+}
+
+.subtitle {
+    color: #ff5c9d;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.profile {
+    width: 185px;
+    height: 185px;
+    object-fit: cover;
+    border-radius: 23px;
+    border: 4px solid white;
+    transform: rotate(2deg);
+    box-shadow: 0 8px 22px rgba(255, 100, 160, 0.18);
+    margin-bottom: 15px;
+    animation: cuteFloat 3s ease-in-out infinite;
+}
+
+@keyframes cuteFloat {
+    0% { transform: translateY(0px) rotate(2deg); }
+    25% { transform: translateY(-10px) rotate(-2deg); }
+    50% { transform: translateY(-15px) rotate(2deg); }
+    75% { transform: translateY(-10px) rotate(4deg); }
+    100% { transform: translateY(0px) rotate(2deg); }
+}
+
+h1 {
+    font-size: 30px;
+    color: #f34591;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.description {
+    color: #a65bd8;
+    font-family: 'Comic Neue', cursive;
+    font-size: 17px;
+    margin-top: 8px;
+    text-align: center;
+}
+
+.next-btn {
+    margin-top: 27px;
+    padding: 13px 30px;
+    width: 168px;
+    border: 3px solid white;
+    border-radius: 40px;
+    background: #ffcb59;
+    color: #754500;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 0 5px 0 #eda82e,
+                0 9px 15px rgba(255, 185, 65, 0.2);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.next-btn:hover {
+    transform: translateY(-4px);
+    background: #ffd779;
+}
+
+.next-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #eda82e;
+}
+
+/* Anniversary link styling */
+.anniversary-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #f34591;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.anniversary-link:hover {
+    color: #ff80b5;
+    transform: scale(1.05);
+}
+
+.progress {
+    position: fixed;
+    bottom: 23px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    background: rgba(255,255,255,0.7);
+    padding: 7px 13px;
+    border-radius: 30px;
+}
+
+.progress span {
+    width: 9px;
+    height: 9px;
+    background: #ffd0e0;
+    border-radius: 50%;
+}
+
+.progress span.active {
+    background: #ff5b9b;
+    transform: scale(1.25);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@media (max-width: 450px) {
+    .card {
+        width: 85%;
+        min-height: 430px;
+        padding-top: 32px;
+    }
+
+    .profile {
+        width: 170px;
+        height: 170px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="top-dots">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <p class="subtitle" id="subtitle">
+        First thing first ~
+    </p>
+
+    <img
+        class="profile"
+        id="profile"
+        src="1.jpg"
+        alt="Your beautiful picture"
+    >
+
+    <h1 id="compliment">
+        you look cute today.
+    </h1>
+
+    <p class="description" id="description">
+        (also yesterday. also tomorrow. yeah.)
+    </p>
+
+    <button class="next-btn" onclick="nextPage()">
+        aww next 🌞
+    </button>
+
+    <!-- Anniversary website link -->
+    <a
+        href="https://troymrnd.github.io/anniv2/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="anniversary-link"
+    >
+            </a>
+
+</div>
+
+<div class="progress" id="progress">
+    <span class="active"></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<script>
+
+const pages = [
+    {
+        subtitle: "First thing first ~",
+        title: "you look cute today.",
+        description: "(also yesterday. also tomorrow. yeah.)"
+    },
+    {
+        subtitle: "Just a reminder ~",
+        title: "you are so special.",
+        description: "(more than you probably know.)"
+    },
+    {
+        subtitle: "Little secret ~",
+        title: "your smile is magic.",
+        description: "(it makes everything brighter.)"
+    },
+    {
+        subtitle: "Hey you ~",
+        title: "keep being you.",
+        description: "(the world needs your sparkle.)"
+    },
+    {
+        subtitle: "One more thing ~",
+        title: "you deserve happiness.",
+        description: "(every single day.)"
+    },
+    {
+        subtitle: "Sending hugs ~",
+        title: "you are loved.",
+        description: "(never forget that.)"
+    },
+    {
+        subtitle: "Last but not least ~",
+        title: "stay wonderful!",
+        description: "(this is your little reminder.)"
+    }
+];
+
+let currentPage = 0;
+
+function nextPage() {
+
+    currentPage++;
+
+    // After all compliments, go to 2nd.html
+    if (currentPage >= pages.length) {
+        window.location.href = "2nd.html";
+        return;
+    }
+
+    const page = pages[currentPage];
+
+    document.getElementById("subtitle").textContent =
+        page.subtitle;
+
+    document.getElementById("compliment").textContent =
+        page.title;
+
+    document.getElementById("description").textContent =
+        page.description;
+
+    // Update progress dots
+    const dots = document.querySelectorAll(".progress span");
+
+    dots.forEach((dot, index) => {
+        dot.classList.toggle("active", index === currentPage);
+    });
+
+}
+
+</script>
+
+</body>
+</html>
