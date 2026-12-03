@@ -225,7 +225,7 @@ h1 {
     <img
         class="profile"
         id="profile"
-        src="1.JPG"
+        src="1.jpg"
         alt="Your beautiful picture"
     >
 
@@ -309,10 +309,11 @@ function nextPage() {
     currentPage++;
 
     // After all compliments, go to 2nd.html
-    if (currentPage >= pages.length) {
-        window.location.href = "https://troymrnd.github.io/anniv2/";
-        return;
-    }
+    // After all compliments, go to the anniversary website
+if (currentPage >= pages.length) {
+    window.location.href = "https://troymrnd.github.io/anniv2/";
+    return;
+}
 
     const page = pages[currentPage];
 
